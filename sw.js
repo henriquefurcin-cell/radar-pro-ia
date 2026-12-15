@@ -1,4 +1,4 @@
-const CACHE='radar-pro-shell-1.1.0';
+const CACHE='radar-pro-shell-1.2.0';
 const BASE=new URL('./',self.location.href);
 const paths=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','maskable-512.png'];
 const urls=paths.map(p=>new URL(p,BASE).href);
